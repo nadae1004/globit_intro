@@ -1,4 +1,6 @@
 /* Web Font */
+@import url('https://cdn.rawgit.com/moonspam/NanumSquare/master/nanumsquare.css');
+
 @font-face {
     font-family: 'Jeongmeokbawi';
     src: url('https://gcore.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/SangSangRockOTF.woff') format('woff');
@@ -166,8 +168,8 @@ body {
 }
 
 .card-icon-2 {
-    width: 134px;
-    height: 128px;
+    width: 150px;
+    height: 134px;
     object-fit: contain;
     display: block;
     margin: 0 auto;
@@ -345,16 +347,6 @@ body {
     .icon-placeholder {
         width: 120px;
         height: 107px;
-    }
-
-    .card-icon {
-        width: 120px;
-        height: 107px;
-    }
-
-    .card-icon-2 {
-        width: 107px;
-        height: 102px;
     }
 
     .card-title {
